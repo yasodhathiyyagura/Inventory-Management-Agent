@@ -1,0 +1,18 @@
+product_id,product_name,current_stock,daily_sales,reorder_level
+P001,Widget A,150,12,50
+P002,Widget B,85,8,40
+P003,Widget C,200,15,60
+P004,Widget D,35,5,30
+P005,Widget E,120,10,45
+P006,Widget F,60,7,35
+P007,Widget G,180,14,55
+P008,Widget H,45,6,25
+P009,Widget I,95,9,40
+P010,Widget J,25,4,20
+P011,Widget K,140,11,50
+P012,Widget L,70,8,35
+P013,Widget M,160,13,55
+P014,Widget N,50,6,30
+P015,Widget O,110,9,45
+
+
